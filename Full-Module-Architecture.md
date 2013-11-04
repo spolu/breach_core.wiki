@@ -2,7 +2,7 @@ This page serves as an early design documentation for Breach fully modularized a
 
 ### Module Storage, Versioning and Discovery
 
-The module architecture is based on GitHub, a module being a public GitHub repository. Modules are referenced by github URLs path `{user|organization}/{repository}`. This lets users activate a module simply by providing its GitHub path. Version information can be attached to a module through the use of git tags with the syntax `vXX.YY.ZZ'.
+The module architecture is based on GitHub, a module being a public GitHub repository. Modules are referenced by github URLs path `{user|organization}/{repository}`. This lets users activate a module simply by providing its GitHub path. Version information can be attached to a module through the use of git tags with the syntax `vXX.YY.ZZ`.
 
 Unless specified by version, a module will be automatically updated by breach. The user shall be prompted of such updates before they take place. Breach tracks version of a module thanks to the tag information available on the module Github repository.
 
