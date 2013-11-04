@@ -38,6 +38,22 @@ Navigation state, open browser windows and pages should be exposed by breach to 
 
 This may be out of scope for now but we might want to provide ACLs on the ExoBrowser API. This could be as simple as having modules declare what they require in their package.json and enforce that they do not use anything else that what they declare
 
+```
+var breach = require('breach');
+
+var module = breach.module({
+  name: 'test'
+});
+
+module.on('cleanup', function(cb_) {});
+module.on('init', function(breach, cb_) {});
+module.on('shutdown, function(cb_) {});
+
+breach.browsers();
+breach.pages(bid);
+breach.page(bid, pid);
+```
+
 ### Roadmap
 
 - Propose basic initialisation and communication API for modules
