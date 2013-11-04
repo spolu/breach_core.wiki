@@ -20,7 +20,7 @@ Therefore the role of breach is to repackage and expose the ExoBrowser API into 
 
 Insights on the adequate API will probably be acquired by modularizing the existing `stack` and `box` controls in the current version of Breach (`v0.1.2`).
 
-Obviously, modules will have access to parts of the ExoBrowser API. Additionally we need to assess the usefulness of additional APIs: module initialization and module communication, navigation state, security, navigation state.
+Obviously, modules will have access to parts of the ExoBrowser API. Additionally we need to assess the usefulness of additional APIs: module initialization and module communication, navigation state, security.
 
 #### Module Initialization API
 
