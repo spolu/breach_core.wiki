@@ -36,7 +36,7 @@ Navigation state, open browser windows and pages should be exposed by breach to 
 
 #### Security
 
-This may be out of scope for now but we might want to provide ACLs on the ExoBrowser API. This could be as simple as having modules declare what they require in their package.json and enforce 
+This may be out of scope for now but we might want to provide ACLs on the ExoBrowser API. This could be as simple as having modules declare what they require in their package.json and enforce that they do not use anything else that what they declare
 
 ### Roadmap
 
