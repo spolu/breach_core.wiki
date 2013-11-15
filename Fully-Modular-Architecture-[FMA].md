@@ -18,13 +18,13 @@ Breach provides a `core` module in charge of navigation (tabs, navigation state,
 
 ### Module API
 
-The module API provides a inter-module RPC and Messaging API. Modules car register for and emit messages. Then can also expose asynchronous methods that can be invoked cross-process by other modules.
+The module API provides a inter-module RPC and Eventing API. Modules car register for and emit messages. Then can also expose asynchronous methods that can be invoked cross-process by other modules.
 
 ```
 var breach = require('breach');
 
-breach.emit(type, msg);
-breach.register(module, type, function(msg) {});
+breach.emit(type, evt);
+breach.register(module, type, function(evt) {});
 
 breach.expose(method, function(args, cb_) {});
 breach.module(module).call(method, args, function(err, result) {}); /* aliased as _ */
