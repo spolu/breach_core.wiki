@@ -29,7 +29,10 @@ breach.register(module, type, function(msg) {});
 breach.expose(method, function(args, cb_) {});
 breach.module(module).call(method, args, function(err, result) {}); /* aliased as _ */
 ```
-The `register` accepts regular expressions for the module and type arguments.
+The `register` accepts regular expressions for the module and type arguments. This will enable modules that don't know each others to communicate by using common conventions (as an example an URL box value update):
+```
+breach.register(/.*/, 'box:value', function(msg) {});
+```
 
 Two special methods will be called by the module manager `init` and `kill` whenever the browser is initializing and shutdowning.
 
