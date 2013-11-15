@@ -51,7 +51,9 @@ core._('create_control', {
   });
 });
 
-breach.register('breach/core', 'state:change', function(msg) {});
+breach.register('breach/core', 'state:change', function(state) {});
+breach.register('breach/core', 'cookie:store', function(cookie) {});
+breach.register('breach/core', 'cookie:retrieve', function(cookie) {});
 
 core._('page_activate', { page_id: '12ae' });
 core._('page_reload', { page_id: '12ae' });
