@@ -16,12 +16,6 @@ state.lock('/path/foo/bar', function(err, status) {});
 state.unlock('/path/foo/bar', function(err, status) {});
 ```
 
-```
-state = breach.state_node({
-  transient: false
-});
-```
-
 Using a P2P DHT seems like a good idea as it's privacy preserving and utterly cool. Unfortunately it's mostly unpracticle for the requirements we have. To compensate for the privacy issue related with storing the user browsing data, the S2O architecture is composed of three components:
 - `storage_node`: Provides the API specified for a given mount point (path)
 - `session_service`: A centralized service that associate a user with its mount table. 
