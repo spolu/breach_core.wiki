@@ -22,5 +22,8 @@ state = breach.state_node({
 });
 ```
 
-- P2P Overlay for routing? `user :-> [state_node]` ?
-- Auth server centralized?
+Using a P2P DHT seems like a good idea as it's privacy preserving and utterly cool. Unfortunately it's mostly unpracticle for the requirements we have. To compensate for the privacy issue related with storing the user browsing data, the S2O architecture is composed of three components:
+- `storage_node`: Provides the API specified for a given mount point (path)
+- `session_service`: A centralized service that associate a user with its mount table. 
+- `device_discovery`: A centralized service to discover devices running Breach.
+
