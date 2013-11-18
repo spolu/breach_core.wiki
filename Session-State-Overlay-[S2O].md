@@ -1,4 +1,4 @@
-Breach is based on a Session State Overlay (S2O) to let users store and retrieve their Session State (Tabs, Cookies, Modules Data, eventually Local Storage, Modules data, ...) from any device running Breach. The end goal is to let any user log into and leverage any device running Breach.
+Breach is based on a Session State Overlay (S2O) to let users store and retrieve their Session State (Tabs, Cookies, Modules Data, Local Storage, ...) from any device running Breach. The end goal is to let any user log into and leverage any device running Breach with or without previous knownledge of the device.
 
 The Session State Overlay exposes a path based API to store and fetch data associated with a path, as well as lock and communicate in realtime:
 ```
