@@ -1,8 +1,8 @@
-This document describes the steps required to create a new module `mod_stats` for Breach.
+This document describes the steps required to create a new example module `mod_stats` for Breach.
 
 ### Create a public github repository
 
-Fist, we create a new public github repository for our module. In our case: `breach/mod_stats`. We'll then initialize the content of the repository with the `package.json` file at the root of the module:
+Fist, we create a new public github repository for our module. In our case: `breach/mod_stats`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
 ```
 {                                                                               
   "name": "mod_stats",                                                          
@@ -19,7 +19,7 @@ The `package.json` describes the module using nodeJS npm's conventions. Breach m
 
 ### Initialization and Destruction
 
-Now we'll create the main script `index.js`. A Breach module must expose a `init` and `kill` function for initialization and destruction. The module is in charge of exiting its process on its own when `kill` is called (otherwise Breach will attempt to kill it 5s after calling the `kill` method):
+Now we'll create the main script `index.js`. A Breach module must expose a `init` and `kill` function for initialization and destruction. The module is in charge of killing its own process when `kill` is called (otherwise Breach will attempt to kill it 5s after calling the `kill` method):
 ```
 /*
  * Breach: [mod_stats] index.js
@@ -47,3 +47,8 @@ process.on('uncaughtException', function (err) {
   common.fatal(err);
 });
 ```
+This module does not serve any purpose, but it is already fully functional and able to run within Breach.
+
+### Testing the module
+
+Open Breach, and navigate to the module manager ([breach://modules])
