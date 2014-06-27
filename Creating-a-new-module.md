@@ -51,7 +51,10 @@ This module does not serve any purpose, but it is already fully functional and a
 
 ### Testing the module
 
-Open Breach, and navigate to the module manager (breach://modules). This is what you should be seing:
+Open Breach, and navigate to the module manager (breach://modules). This is more or less what you should be seing:
 ![](http://i.imgur.com/Wy1YRJu.png)
+
+From there you can install and run the local version of your module by entering a local path in the install input bar (`local:~/path/to/your/module`)
+![](http://i.imgur.com/ET2VPDT.png)
 
 
