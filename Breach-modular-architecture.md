@@ -1,4 +1,4 @@
-This pages describes Breach modular architecture (FMA).
+This pages describes Breach modular architecture.
 
 ### Module Storage, Versioning and Discovery
 
