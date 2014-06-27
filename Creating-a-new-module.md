@@ -1,0 +1,49 @@
+This document describes the steps required to create a new module `mod_stats` for Breach.
+
+### Create a public github repository
+
+Fist, we create a new public github repository for our module. In our case: `breach/mod_stats`. We'll then initialize the content of the repository with the `package.json` file at the root of the module:
+```
+{                                                                               
+  "name": "mod_stats",                                                          
+  "version": "0.1.0",                                                           
+  "main": "./index.js",                                                         
+  "dependencies": {                                                             
+    "breach_module": "0.3.x",                                                   
+    "async": "0.9.x",                                                           
+    "request": "2.36.x"                                                         
+  }                                                                             
+}        
+```
+The `package.json` describes the module using nodeJS npm's conventions. Breach module management is based on npm for dependency management. What characterize a Breach module compared to any other npm module is the presence of the `breach_module` dependency which works only when run from within Breach as a module and exposes its API to the module.
+
+### Initialization and Destruction
+
+Now we'll create the main script `index.js`. A Breach module must expose a `init` and `kill` function for initialization and destruction. The module is in charge of exiting its process on its own when `kill` is called (otherwise Breach will attempt to kill it 5s after calling the `kill` method):
+```
+/*
+ * Breach: [mod_stats] index.js
+ *
+ * Copyright (c) 2014, Stanislas Polu. All rights reserved.
+ *
+ * @author: spolu
+ *
+ * @log:
+ * - 2014-06-26 spolu   Creation
+ */
+"use strict"
+
+var breach = require('breach_module');
+
+breach.expose('init', function(src, args, cb_) {
+  console.log('Initialization');
+});
+
+breach.expose('kill', function(args, cb_) {
+  common.exit(0);
+});
+
+process.on('uncaughtException', function (err) {
+  common.fatal(err);
+});
+```
