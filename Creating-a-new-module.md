@@ -52,9 +52,20 @@ This module does not serve any purpose, but it is already fully functional and a
 ### Testing the module
 
 Open Breach, and navigate to the module manager (breach://modules). This is more or less what you should be seing:
+
 ![](http://i.imgur.com/Wy1YRJu.png)
 
 From there you can install and run the local version of your module by entering a local path in the install input bar (`local:~/path/to/your/module`)
-![](http://i.imgur.com/vOpfAEZ.png)
 
+http://i.imgur.com/faoPqQK.png![](http://i.imgur.com/vOpfAEZ.png)
+
+Click install and your module should be running locally!
+
+![](http://i.imgur.com/2qeoUHQ.png)
+
+You can now access the output of your module directly from the module manager. To do so, click on the `out` action next to your module name. You check that your module `init` function was indeed called:
+
+![](http://i.imgur.com/faoPqQK.png)
+
+This module output page is very useful for debugging modules. You can also directly access the file containing all the module logs from the path displayed at the top of the page.
 
