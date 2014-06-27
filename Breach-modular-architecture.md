@@ -1,4 +1,4 @@
-This pages describes Breach fully modular architecture (FMA).
+This pages describes Breach modular architecture (FMA).
 
 ### Module Storage, Versioning and Discovery
 
@@ -12,24 +12,27 @@ Module Discovery is not in the scope of this specification. It could be entirely
 
 Modules run in a separate process. This offers isolation with the main Breach process and permits the enforcement of ACLs on what a module can or cannot do with the browser. For now modules are not sandboxed and have full access to the NodeJS APIs.
 
-A module is in charge of displaying a specific control to the user while using the Breach Browser and/or injecting CSS/JS into webpages visited and/or simply tracking the usage of the Browser. The creation of entirely standalone apps using the FMA is out of scope.
+A module is in charge of displaying a specific control to the user while using the Breach Browser and/or injecting CSS/JS into webpages visited and/or simply tracking the usage of the Browser. The creation of entirely standalone apps using the Breach modulare architecture is out of scope.
 
 Breach provides a `core` module in charge of navigation (tabs, navigation state, ...), and related data storage (cookies, localstorage, indexedDB, etc...). The `core` module also exposes an API for other modules to alter and act upon the navigation state.
 
 ### Module API
 
-The module API provides a inter-module RPC and Eventing API. Modules car register for and emit messages. Then can also expose asynchronous procedures that can be invoked cross-process by other modules.
+The module API provides a inter-module RPC and Eventing API. Modules can register for and emit messages. They can also expose asynchronous procedures that can be invoked cross-process by other modules.
 
 ```
-var breach = require('breach');
+var breach = require('breach_module');
 
 breach.emit(type, evt);
-var rid = breach.register(module, type, function(evt) {});
+var rid = breach.register('mod_test', 'foo');
+breach.module('mod_test').on('foo', function(evt) {});
+
 breach.unregister(rid);
 
-breach.expose(proc, function(args, cb_) {});
+breach.expose(proc, function(src, args, cb_) {});
 breach.remove(proc);
-breach.module(module).call(proc, args, function(err, result) {}); /* aliased as _ */
+
+breach.module('mod_test').call('test', args, function(err, result) {});
 ```
 The `register` accepts regular expressions for the module and type arguments. This will enable modules that don't know each others to communicate by using common conventions (as an example an URL box value update):
 ```
@@ -46,10 +49,10 @@ Breach exposes its own `breach/core` module for other module to interact with th
 
 ```
 var core = breach.module('breach/core');
-core._('create_control', {
+core.call('create_control', {
   url: 'http://localhost:1234'
 }, function(err, control_id) {
-  core._('show_control', {
+  core.call('show_control', {
     control_id: control_id,
     type: 'TOP',
     dimension: 200
@@ -57,18 +60,6 @@ core._('create_control', {
 });
 
 breach.register('breach/core', 'state:change', function(state) {});
-breach.register('breach/core', 'cookie:store', function(cookie) {});
-breach.register('breach/core', 'cookie:retrieve', function(cookie) {});
 
-core._('page_activate', { page_id: '12ae' });
-core._('page_reload', { page_id: '12ae' });
-core._('page_load_url', { page_id: '12ae', url: 'http://google.com' });
 // ...
 ```
-
-### Roadmap
-
-- [x] Propose basic initialisation and communication API for modules
-- [] Implement an initial module manager
-- [] Implement an initial core module
-- [] Modularize stack and box
