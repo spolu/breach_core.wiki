@@ -51,4 +51,4 @@ This module does not serve any purpose, but it is already fully functional and a
 
 ### Testing the module
 
-Open Breach, and navigate to the module manager ([breach://modules])
+Open Breach, and navigate to the module manager (breach://modules)
