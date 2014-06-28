@@ -72,8 +72,7 @@ This module output page is very useful for debugging modules. You can also direc
 ### Adding functionalities
 
 You can now add functionalities to the module. To do so, please refer to:
-- 
-- 
+- [Breach Modular Architecture](https://github.com/breach/breach_core/wiki/Breach-modular-architecture)
 
 ### Publishing the module
 
