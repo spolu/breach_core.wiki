@@ -57,7 +57,7 @@ Open Breach, and navigate to the module manager (breach://modules). This is more
 
 From there you can install and run the local version of your module by entering a local path in the install input bar (`local:~/path/to/your/module`)
 
-http://i.imgur.com/faoPqQK.png![](http://i.imgur.com/vOpfAEZ.png)
+![](http://i.imgur.com/vOpfAEZ.png)
 
 Click install and your module should be running!
 
