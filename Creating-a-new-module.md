@@ -69,8 +69,12 @@ You can now access the output of your module directly from the module manager. T
 
 This module output page is very useful for debugging modules. You can also directly access the file containing all the module logs from the path displayed at the top of the page.
 
-### Listening to events
+### Adding functionalities
 
-We can now go back to the module `index.js` file and add the ability to listen to events.
+You can now add functionalities to the module. To do so, please refer to:
+- 
+- 
 
 ### Publishing the module
+
+Publishing the module is as easy as pushing your code to your GitHub repository. Once this is done, the module will be publicly available from the module manager under the path: `github:{author}/{repository}` (in our case: `github:breach/mod_stats`)
