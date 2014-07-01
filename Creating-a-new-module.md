@@ -37,6 +37,7 @@ var breach = require('breach_module');
 
 breach.expose('init', function(src, args, cb_) {
   console.log('Initialization');
+  return cb_();
 });
 
 breach.expose('kill', function(args, cb_) {
