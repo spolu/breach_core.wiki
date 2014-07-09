@@ -22,6 +22,8 @@ darwin:
 - ExoBrwoser.app/
 ```
 
+In the following section we'll refer to that file as `exo_browser.tar.gz`
+
 ## 2. Getting the Code
 
 #### Get `breach_core` Source Code
