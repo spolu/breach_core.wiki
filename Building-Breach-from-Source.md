@@ -62,4 +62,6 @@ make dist_linux ARCH=x64 EXO_BROWSER=/path/to/exo_browser.tar.gz
 ```
 
 On `darwin`:
-
+```
+make dist_linux ARCH=ia32 EXO_BROWSER=/path/to/exo_browser.tar.gz
+```
