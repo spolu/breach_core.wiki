@@ -46,13 +46,13 @@ On `darwin`:
 
 Be careful, on `darwin` there are known issues related to the fact of running the ExoBrowser executable directly from the command line instead of through the `open` command or the standard appplication icon. (see [crbug 380199](http://crbug.com/380199))
 
-**Advanced Uses:** The ExoBrowser by default looks for a `shell` directory located next to its executable on `linux` or in the application package on `darwin` (`ExoBrowser.app/Contents/Resources/shell`) and executes its content at startup. The default shell content is a very basic browser implementation using directly the ExoBrowser APIs.
+**Advanced uses:** The ExoBrowser by default looks for a `shell` directory located next to its executable on `linux` or in the application package on `darwin` (`ExoBrowser.app/Contents/Resources/shell`) and executes its content at startup. The default shell content is a very basic browser implementation using directly the ExoBrowser APIs.
 
 Another strategy to properly run Breach directly from the ExoBrowser is to replace the content of the `shell/` directory by the content of `breach_core`.
 
 ## 3. Making a release of Breach
 
-There are two scripts in `dist/` that are in charge of packaging Breach as a fully functional app on `linux` and `darwin`. They do exactly what was describe in the previous section, they package `breach_core` within the `shell` directory of the `ExoBrowser` build they are given as argument and proceed with some renaming.
+There are two scripts in `dist/` that are in charge of packaging Breach as a fully functional app on `linux` and `darwin`. They do exactly what was describe in the previous section, they package `breach_core` within the `shell` directory of the `ExoBrowser` build they are given as argument.
 
 The two scripts are executable from the Makefile with the following commands:
 
@@ -65,3 +65,5 @@ On `darwin`:
 ```
 make dist_linux ARCH=ia32 EXO_BROWSER=/path/to/exo_browser.tar.gz
 ```
+
+After packaging `breach_core`, these scripts proceed with packaging the files in a certain directory structure on `linux` appropriate to be auto-updated, and then perform a few renamings. Finally they attempt to sign the release build so that, if properly signed, it's ready for use within the auto-update system.
