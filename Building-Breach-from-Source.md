@@ -44,7 +44,11 @@ On `darwin`:
 /path/to/ExoBrowser.app/Contents/MacOS/ExoBrowser --raw ~/path/to/breach_core
 ```
 
-Be careful, on `darwin` there are known issues related to the fact of running the ExoBrowser executable directly from the command line instead of through the `open` command or the standard appplication icon. (see [CrBug 380199](http://crbug.com/380199)
+Be careful, on `darwin` there are known issues related to the fact of running the ExoBrowser executable directly from the command line instead of through the `open` command or the standard appplication icon. (see [crbug 380199](http://crbug.com/380199))
+
+**Advanced Usres:** The ExoBrowser by default looks for a `shell` directory located next to its executable on `linux` or in the application package on `darwin` (`ExoBrowser.app/Contents/Resources/shell`) and executes its content at startup. The default shell content is a very basic browser implementation using directly the ExoBrowser APIs.
+
+Another strategy to properly run Breach directly from the ExoBrowser is to replace the content of the `shell/` directory by the content of `breach_core`.
 
 ## 3. Making a release of Breach
 
