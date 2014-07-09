@@ -30,6 +30,21 @@ In the following section we'll refer to that file as `exo_browser.tar.gz`
 
 1. clone `git@github.com:breach/breach_core.git`
 
+## 3. Running Breach directly
+
+From there, you can already run Breach directly using the ExoBrowser and specifying the scripts to be executed to be the content of `breach_core`.
+
+On `linux`:
+```
+/path/to/exo_browser --raw /path/to/breach_core
+```
+
+On `darwin`:
+```
+/path/to/ExoBrowser.app/Contents/MacOS/ExoBrowser --raw ~/path/to/breach_core
+```
+
+
 ## 3. Making a release of Breach
 
 There are two scripts 
