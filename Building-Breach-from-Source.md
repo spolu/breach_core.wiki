@@ -46,11 +46,20 @@ On `darwin`:
 
 Be careful, on `darwin` there are known issues related to the fact of running the ExoBrowser executable directly from the command line instead of through the `open` command or the standard appplication icon. (see [crbug 380199](http://crbug.com/380199))
 
-**Advanced Usres:** The ExoBrowser by default looks for a `shell` directory located next to its executable on `linux` or in the application package on `darwin` (`ExoBrowser.app/Contents/Resources/shell`) and executes its content at startup. The default shell content is a very basic browser implementation using directly the ExoBrowser APIs.
+**Advanced Uses:** The ExoBrowser by default looks for a `shell` directory located next to its executable on `linux` or in the application package on `darwin` (`ExoBrowser.app/Contents/Resources/shell`) and executes its content at startup. The default shell content is a very basic browser implementation using directly the ExoBrowser APIs.
 
 Another strategy to properly run Breach directly from the ExoBrowser is to replace the content of the `shell/` directory by the content of `breach_core`.
 
 ## 3. Making a release of Breach
 
-There are two scripts 
+There are two scripts in `dist/` that are in charge of packaging Breach as a fully functional app on `linux` and `darwin`. They do exactly what was describe in the previous section, they package `breach_core` within the `shell` directory of the `ExoBrowser` build they are given as argument and proceed with some renaming.
+
+The two scripts are executable from the Makefile with the following commands:
+
+On `linux`:
+```
+make dist_linux ARCH=x64 EXO_BROWSER=/path/to/exo_browser.tar.gz
+```
+
+On `darwin`:
 
