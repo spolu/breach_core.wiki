@@ -2,7 +2,25 @@ Breach is composed of `breach_core` the core Javascript implementation that runs
 
 ## 1. Building the ExoBrowser
 
-First to do is therefore to build the ExoBrowser itself. To do so you can refer to this wiki article: [Building the ExoBrowser](https://github.com/breach/exo_browser/wiki/Building-the-ExoBrowser)
+First to do is therefore to build the ExoBrowser itself. To do so you can refer to this wiki article: [Building the ExoBrowser](https://github.com/breach/exo_browser/wiki/Building-the-ExoBrowser).
+
+Once you have successfully built and run the ExoBrowser, you can create a tarball containing the following list of files from `out/Release`:
+```
+linux:
+- exo_browser
+- exo_browser.pak
+- exo_browser_resources.pak
+- icudtl.dat
+- lib/
+- libffmpegsumo.so
+- libosmesa.so
+- libyuv.a
+- resources/
+- shell/
+
+darwin:
+- ExoBrwoser.app/
+```
 
 ## 2. Getting the Code
 
@@ -12,4 +30,5 @@ First to do is therefore to build the ExoBrowser itself. To do so you can refer 
 
 ## 3. Making a release of Breach
 
+There are two scripts 
 
