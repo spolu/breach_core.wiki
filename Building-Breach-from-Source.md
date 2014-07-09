@@ -44,6 +44,7 @@ On `darwin`:
 /path/to/ExoBrowser.app/Contents/MacOS/ExoBrowser --raw ~/path/to/breach_core
 ```
 
+Be careful, on `darwin` there are known issues related to the fact of running the ExoBrowser executable directly from the command line instead of through the `open` command or the standard appplication icon. (see [CrBug 380199](http://crbug.com/380199)
 
 ## 3. Making a release of Breach
 
