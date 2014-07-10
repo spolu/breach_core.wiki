@@ -1,11 +1,11 @@
-This document describes the steps required to create a new example module `mod_stats` for Breach.
+This document describes the steps required to create a new example module `mod_test` for Breach.
 
 ### Create a public github repository
 
-Fist, we create a new public github repository for our module. In our case: `breach/mod_stats`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
+Fist, we create a new public github repository for our module. In our case: `breach/mod_test`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
 ```
 {                                                                               
-  "name": "mod_stats",                                                          
+  "name": "mod_test",                                                          
   "version": "0.1.0",                                                           
   "main": "./index.js",                                                         
   "dependencies": {                                                             
@@ -22,7 +22,7 @@ The `package.json` describes the module using nodeJS npm's conventions. Breach m
 Now we'll create the main script `index.js`. A Breach module must expose a `init` and `kill` function for initialization and destruction. The module is in charge of killing its own process when `kill` is called (otherwise Breach will attempt to kill it 5s after calling the `kill` method):
 ```
 /*
- * Breach: [mod_stats] index.js
+ * Breach: [mod_test] index.js
  *
  * Copyright (c) 2014, Stanislas Polu. All rights reserved.
  *
@@ -81,4 +81,4 @@ You can now add functionalities to the module. To do so, please refer to:
 
 ### Publishing the module
 
-Publishing the module is as easy as pushing your code to your GitHub repository. Once this is done, the module will be publicly available from the module manager under the path: `github:{author}/{repository}` (in our case: `github:breach/mod_stats`)
+Publishing the module is as easy as pushing your code to your GitHub repository. Once this is done, the module will be publicly available from the module manager under the path: `github:{author}/{repository}` (in our case: `github:breach/mod_test`)
