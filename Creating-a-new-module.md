@@ -52,7 +52,7 @@ process.on('uncaughtException', function (err) {
 ```
 This module does not serve any purpose, but it is already fully functional and able to run within Breach.
 
-The `init` and `kill` method exposure must be called within the `breach.init` function callback so that the `core_module` can properly synchronize the call to your `init` procedure and let you time to do some work before initializing the module system. Basically the call to `breach.init` will send a message to the `core_module` which will then call your `init` procedure if defined.
+The `init` and `kill` methods must be exposed within the `breach.init` function callback so that the `core_module` can properly synchronize the call to your `init` procedure and let you time to do some work before if needed. Basically the call to `breach.init` will send a message to the `core_module` which will then call your `init` procedure if defined.
 
 ### Running the module for the first time
 
