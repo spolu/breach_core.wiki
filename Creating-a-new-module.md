@@ -35,13 +35,15 @@ Now we'll create the main script `index.js`. A Breach module must expose a `init
 
 var breach = require('breach_module');
 
-breach.expose('init', function(src, args, cb_) {
-  console.log('Initialization');
-  return cb_();
-});
-
-breach.expose('kill', function(args, cb_) {
-  common.exit(0);
+breach.init(function() {
+  breach.expose('init', function(src, args, cb_) {
+    console.log('Initialization');
+    return cb_();
+  });
+  
+  breach.expose('kill', function(args, cb_) {
+    common.exit(0);
+  });
 });
 
 process.on('uncaughtException', function (err) {
@@ -49,6 +51,8 @@ process.on('uncaughtException', function (err) {
 });
 ```
 This module does not serve any purpose, but it is already fully functional and able to run within Breach.
+
+The `init` and `kill` method exposure must be called within the `breach.init` function callback so that the `core_module` can properly synchronize the call to your `init` procedure and let you time to do some work before initializing the module system. Basically the call to `breach.init` will send a message to the `core_module` which will then call your `init` procedure if defined.
 
 ### Running the module for the first time
 
