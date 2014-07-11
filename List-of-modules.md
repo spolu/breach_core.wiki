@@ -5,5 +5,5 @@ List your work-in-progress modules here:
 
 List your module ideas here:
 * [mod_tor discussion](https://github.com/breach/breach_core/issues/86)
-* [mod_modsearchlist discussion](https://github.com/breach/breach_core/issues/97)
+* [mod_findmod discussion](https://github.com/breach/breach_core/issues/97)
 * keepasshttp support, like in [passifox](https://github.com/pfn/passifox/)
