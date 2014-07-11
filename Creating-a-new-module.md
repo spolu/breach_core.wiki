@@ -2,7 +2,7 @@ This document describes the steps required to create a new example module `mod_t
 
 ### Create a public github repository
 
-Fist, we create a new public github repository for our module. In our case: `breach/mod_test`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
+First, we create a new public github repository for our module. In our case: `breach/mod_test`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
 ```
 {                                                                               
   "name": "mod_test",                                                          
