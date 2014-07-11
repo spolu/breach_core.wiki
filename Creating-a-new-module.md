@@ -3,7 +3,8 @@ This document describes the steps required to create a new example module `mod_t
 ### Create a public github repository
 
 First, we create a new public github repository for our module. In our case: `breach/mod_test`. We'll then initialize the content of the repository a the `package.json` file at the root of the module:
-```
+
+```json
 {                                                                               
   "name": "mod_test",                                                          
   "version": "0.1.0",                                                           
@@ -15,12 +16,14 @@ First, we create a new public github repository for our module. In our case: `br
   }                                                                             
 }        
 ```
+
 The `package.json` describes the module using nodeJS npm's conventions. Breach module management is based on npm for dependency management. What characterize a Breach module compared to any other npm module is the presence of the `breach_module` dependency which works only when run from within Breach as a module and exposes its API to the module.
 
 ### Initialization and Destruction
 
 Now we'll create the main script `index.js`. A Breach module must expose a `init` and `kill` function for initialization and destruction. The module is in charge of killing its own process when `kill` is called (otherwise Breach will attempt to kill it 5s after calling the `kill` method):
-```
+
+```js
 /*
  * Breach: [mod_test] index.js
  *
@@ -31,7 +34,7 @@ Now we'll create the main script `index.js`. A Breach module must expose a `init
  * @log:
  * - 2014-06-26 spolu   Creation
  */
-"use strict"
+'use strict';
 
 var breach = require('breach_module');
 
@@ -50,6 +53,7 @@ process.on('uncaughtException', function (err) {
   common.fatal(err);
 });
 ```
+
 This module does not serve any purpose, but it is already fully functional and able to run within Breach.
 
 The `init` and `kill` methods must be exposed within the `breach.init` function callback so that the `core_module` can properly synchronize the call to your `init` procedure and let you time to do some work before if needed. Basically the call to `breach.init` will send a message to the `core_module` which will then call your `init` procedure if defined.
