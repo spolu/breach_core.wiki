@@ -1,6 +1,6 @@
 List your working modules here:
 
-List your in-progress modules here:
+List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
 
 List your module ideas here:
