@@ -74,6 +74,17 @@ You can now access the output of your module directly from the module manager. T
 
 This module output page is very useful for debugging modules. You can also directly access the file containing all the module logs from the path displayed at the top of the page.
 
+### Debugging the module
+
+If you restart the module from the output page, you ought to notice that it dumps a stack trace caused by a reference to a missing file, `common.js`.  To fix the bug, first download a copy of the `common.js` library into the `lib` folder.
+
+```bash
+$ mkdir lib
+$ wget -P ./lib https://raw.githubusercontent.com/breach/mod_strip/master/lib/common.js
+```
+
+Then, add the line `var common = require("./lib/common.js")` to `index.js`.  Now, after you reload the module it should be able to be restarted without raising an error.
+
 ### Adding functionalities
 
 You can now add functionalities to the module. To do so, please refer to:
