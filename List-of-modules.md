@@ -1,4 +1,6 @@
 List your working modules here:
+* [mod_strip](https://github.com/breach/mod_strip) Basic tabbing & url box system
+* [mod_stats](https://github.com/breach/mod_stats) Usage stats aggregation to GA
 
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
