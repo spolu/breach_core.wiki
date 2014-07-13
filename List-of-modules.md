@@ -6,9 +6,9 @@ List your working modules here:
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
 * [mod_shortcuts](https://github.com/derLukers/mod_shortcuts)
+* [mod_findmod](https://github.com/knownasilya/mod_findmod) and [discussion](https://github.com/breach/breach_core/issues/97)
 
 List your module ideas here:
 * [mod_tor discussion](https://github.com/breach/breach_core/issues/86)
-* [mod_findmod discussion](https://github.com/breach/breach_core/issues/97)
 * keepasshttp support, like in [passifox](https://github.com/pfn/passifox/)
 * status_bar
