@@ -4,6 +4,8 @@ Breach is composed of `breach_core` the core Javascript implementation that runs
 
 First to do is therefore to build the ExoBrowser itself. To do so you can refer to this wiki article: [Building the ExoBrowser](https://github.com/breach/exo_browser/wiki/Building-the-ExoBrowser).
 
+You can also find binary release of the ExoBrowser here: [ExoBrowser Releases](https://github.com/breach/releases/tree/master/exo_browser)
+
 Once you have successfully built and run the ExoBrowser, you can create a tarball containing the following list of files from `out/Release`:
 ```
 linux:
