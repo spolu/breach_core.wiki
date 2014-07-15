@@ -2,7 +2,7 @@ List your working modules here:
 * [mod_strip](https://github.com/breach/mod_strip) Basic tabbing & url box system
 * [mod_stats](https://github.com/breach/mod_stats) Usage stats aggregation to GA
 * [mod_newtab_clock](https://github.com/RobinMalfait/mod_newtab_clock) A beautiful new tab page.
-* [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard)
+* [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard) User customisable dashboard as new tab.
 
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
