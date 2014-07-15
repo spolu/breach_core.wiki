@@ -9,6 +9,7 @@ List your work-in-progress modules here:
 * [mod_history](https://github.com/kesla/mod_history)
 * [mod_shortcuts](https://github.com/derLukers/mod_shortcuts)
 * [mod_newtab_startpage](https://github.com/N00D13/newtab_startpage)
+* [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard)
 
 List your module ideas here:
 * [mod_tor discussion](https://github.com/breach/breach_core/issues/86)
