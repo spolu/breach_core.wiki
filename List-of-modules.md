@@ -5,6 +5,7 @@ List your working modules here:
 * [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard) User customisable dashboard as new tab.
 * [mod_newtab_startpage](https://github.com/N00D13/newtab_startpage) A beautiful Startpage.
 * [mod_newtab_imageclock](https://github.com/thecopy/mod_newtab_imageclock) Another beautiful Startpage. With a clean clock and rotating nature images
+* [mod_feedread](https://github.com/N00D13/mod_newtab_feedread) A RSS Feed Reader Module. (Only works with Dropbox acc)
 
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
