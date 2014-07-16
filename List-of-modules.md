@@ -11,7 +11,7 @@ List your work-in-progress modules here:
 * [breach-module-manager](https://github.com/mblarsen/breach-module-manager) and [discussion](https://github.com/breach/breach_core/issues/97)
 * [mod_history](https://github.com/kesla/mod_history)
 * [mod_shortcuts](https://github.com/derLukers/mod_shortcuts)
-* [mod_pdfviewer](https://github.com/N00D13/pdf.js)
+* [mod_pdfviewer](https://github.com/N00D13/mod_pdfviewer) PDF Viewer Module
 
 
 List your module ideas here:
