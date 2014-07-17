@@ -132,16 +132,83 @@ breach.module('core').call('tabs_state', { id: '881d3dc8c12b8c8a08db935a292d448c
 - [List](#modules-list)
 
 #### Modules Add
+Add the specified module.
+
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_add', {
+  path: 'github:breach/mod_strip'
+}, function(err, tabs) {
+  console.log(arguments);
+});
+```
 
 #### Modules Install
+Install the specified module.
+
+*Note: Before installing you must [add the module](#modules-add).*
+
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_install', {
+  path: 'github:breach/mod_strip'
+}, function(err, tabs) {
+  console.log(arguments);
+});
+```
 
 #### Modules Remove
+Remove the specified module.
+
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_remove', {
+  path: 'github:breach/mod_strip'
+}, function(err, tabs) {
+  console.log(arguments);
+});
+```
 
 #### Modules Update
+Update the specified module.
 
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_update', {
+  path: 'github:breach/mod_strip'
+}, function(err, tabs) {
+  console.log(arguments);
+});
+```
 #### Modules Run
+Runs the specified module by the path.
+
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_run', {
+  path: 'github:breach/mod_strip'
+}, function(err, tabs) {
+  console.log(arguments);
+});
+```
 
 #### Modules Kill
+This method will kill a module process and then return the module details to your callback.
 
 ##### Arguments
 
@@ -158,6 +225,8 @@ breach.module('core').call('modules_kill', {
 ```
 
 #### Modules List
+List all the installed modules.
+
 ```javascript
 breach.module('core').call('modules_list', {}, function(err, modules) {
   console.log(modules);
