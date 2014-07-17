@@ -4,21 +4,21 @@ Welcome to the API reference wiki. This document will explain what methods are a
 The Tabs module is in charge of tracking and managing tab states.
 
 ### Methods
-- [Close](#close)
-- [Show](#show)
-- [Focus](#focus)
-- [Get](#get)
-- [Load URL](#load-url)
-- [Back or Forward](#back-or-forward)
-- [Reload](#reload)
-- [Find Next](#find-next)
-- [Find Stop](#find-stop)
-- [Devtools](#devtools)
-- [Set Context Menu Builder](#set-context-menu-builder)
-- [New Tab URL](#new-tab-url)
-- [State](#state)
+- [Close](#tabs-close)
+- [Show](#tabs-show)
+- [Focus](#tabs-focus)
+- [Get](#tabs-get)
+- [Load URL](#tabs-load-url)
+- [Back or Forward](#tabs-back-or-forward)
+- [Reload](#tabs-reload)
+- [Find Next](#tabs-find-next)
+- [Find Stop](#tabs-find-stop)
+- [Devtools](#tabs-devtools)
+- [Set Context Menu Builder](#tabs-set-context-menu-builder)
+- [New Tab URL](#tabs-new-tab-url)
+- [State](#tabs-state)
 
-#### Close
+#### Tabs Close
 Closes a tab by ID, can specify another name to make visible.
 
 ```javascript
@@ -27,7 +27,7 @@ breach.module('core').call('tabs_close', { id: '881d3dc8c12b8c8a08db935a292d448c
 });
 ```
 
-#### Show
+#### Tabs Show
 Makes a specified tab visible.
 
 ```javascript
@@ -36,7 +36,7 @@ breach.module('core').call('tabs_show', { id: '881d3dc8c12b8c8a08db935a292d448ce
 });
 ```
 
-#### Focus
+#### Tabs Focus
 Focuses the tabs (and make it visible before if needed).
 
 ```javascript
@@ -45,7 +45,7 @@ breach.module('core').call('tabs_focus', { id: '881d3dc8c12b8c8a08db935a292d448c
 });
 ```
 
-#### Get
+#### Tabs Get
 Retrieves the opened tabs.
 
 ```javascript
@@ -54,7 +54,7 @@ breach.module('core').call('tabs_get', { id: '881d3dc8c12b8c8a08db935a292d448cee
 });
 ```
 
-#### Load URL
+#### Tabs Load URL
 Loads the specified url in the specified tab.
 
 ```javascript
@@ -63,7 +63,7 @@ breach.module('core').call('tabs_load_url', { id: '881d3dc8c12b8c8a08db935a292d4
 });
 ```
 
-#### Back or Forward
+#### Tabs Back or Forward
 Go back for the specified tab.
 
 ```javascript
@@ -72,7 +72,7 @@ breach.module('core').call('tabs_back_or_forward', { id: '881d3dc8c12b8c8a08db93
 });
 ```
 
-#### Reload
+#### Tabs Reload
 Reload the specified tab.
 
 ```javascript
@@ -81,11 +81,11 @@ breach.module('core').call('tabs_reload', { id: '881d3dc8c12b8c8a08db935a292d448
 });
 ```
 
-#### Find Next
+#### Tabs Find Next
 
-#### Find Stop
+#### Tabs Find Stop
 
-#### Dev Tools
+#### Tabs Dev Tools
 Retrieve the devtools URL for the given tab.
 
 ```javascript
@@ -94,14 +94,14 @@ breach.module('core').call('tabs_devtools', { id: '881d3dc8c12b8c8a08db935a292d4
 });
 ```
 
-#### Set Context Menu Builder
+#### Tabs Set Context Menu Builder
 ```javascript
 breach.module('core').call('tabs_set_context_menu_builder', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
   if (err) console.log('error: %s', err);
 });
 ```
 
-#### New Tab URL
+#### Tabs New Tab URL
 Sets the new tab URL as well (also used as default URL).
 
 ```javascript
@@ -110,11 +110,56 @@ breach.module('core').call('tabs_new_tab_url', { id: '881d3dc8c12b8c8a08db935a29
 });
 ```
 
-#### State
+#### Tabs State
 Retrieves the current tabs state (normally sent through push_state).
 
 ```javascript
 breach.module('core').call('tabs_state', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
   if (err) console.log('error: %s', err);
+});
+```
+
+## Modules [source](https://github.com/breach/breach_core/blob/master/lib/core_module.js)
+
+### Methods
+
+- [Add](#modules-add)
+- [Install](#modules-install)
+- [Remove](#modules-remove)
+- [Update](#modules-update)
+- [Run](#modules-run)
+- [Kill](#modules-kill)
+- [List](#modules-list)
+
+#### Modules Add
+
+#### Modules Install
+
+#### Modules Remove
+
+#### Modules Update
+
+#### Modules Run
+
+#### Modules Kill
+
+##### Arguments
+
+| Name | Description              | Example                 |
+| ---- | ------------------------ | ----------------------- |
+| path | The git repository path. | github:breach/mod_strip |
+
+```javascript
+breach.module('core').call('modules_kill', {
+  path: 'github:breach/mod_strip'
+}, function(err, modules) {
+  console.log(arguments);
+});
+```
+
+#### Modules List
+```javascript
+breach.module('core').call('modules_list', {}, function(err, modules) {
+  console.log(modules);
 });
 ```
