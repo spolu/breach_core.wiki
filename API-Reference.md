@@ -20,7 +20,12 @@ The Tabs module is in charge of tracking and managing tab states.
 
 #### Tabs Close
 Closes a tab by ID, can specify another name to make visible.
+Install the specified module.
 
+Name  | Description                   | Example                 |
+----- | ----------------------------- | ----------------------- |
+id    | The tab ID.                   | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+focus | Whether to focus on the page. | true
 ```javascript
 breach.module('core').call('tabs_close', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function() {
   if (err) console.log('err: %s', err);
