@@ -22,10 +22,11 @@ The Tabs module is in charge of tracking and managing tab states.
 Closes a tab by ID, can specify another name to make visible.
 Install the specified module.
 
-Name  | Description                   | Example                 |
------ | ----------------------------- | ----------------------- |
-id    | The tab ID.                   | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
-focus | Whether to focus on the page. | true
+Name  | Description                      | Example
+----- | -------------------------------- | -----------------------
+id    | The tab ID.                      | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+focus | Whether to focus on the page.    | true
+
 ```javascript
 breach.module('core').call('tabs_close', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function() {
   if (err) console.log('err: %s', err);
@@ -34,6 +35,11 @@ breach.module('core').call('tabs_close', { id: '881d3dc8c12b8c8a08db935a292d448c
 
 #### Tabs Show
 Makes a specified tab visible.
+
+Name  | Description                      | Example
+----- | -------------------------------- | -----------------------
+id    | The tab ID.                      | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+focus | Whether to focus on the page.    | true
 
 ```javascript
 breach.module('core').call('tabs_show', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
@@ -44,6 +50,10 @@ breach.module('core').call('tabs_show', { id: '881d3dc8c12b8c8a08db935a292d448ce
 #### Tabs Focus
 Focuses the tabs (and make it visible before if needed).
 
+Name  | Description                      | Example
+----- | -------------------------------- | -----------------------
+id    | The tab ID.                      | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+
 ```javascript
 breach.module('core').call('tabs_focus', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
   if (err) console.log('error: %s', err);
@@ -52,6 +62,10 @@ breach.module('core').call('tabs_focus', { id: '881d3dc8c12b8c8a08db935a292d448c
 
 #### Tabs Get
 Retrieves the opened tabs.
+
+Name  | Description                      | Example
+----- | -------------------------------- | -----------------------
+id    | The tab ID.                      | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
 
 ```javascript
 breach.module('core').call('tabs_get', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
@@ -62,6 +76,11 @@ breach.module('core').call('tabs_get', { id: '881d3dc8c12b8c8a08db935a292d448cee
 #### Tabs Load URL
 Loads the specified url in the specified tab.
 
+Name  | Description  | Example
+----- | ------------ | -----------------------
+id    | The tab ID.  | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+url   | The tab URL. | true
+
 ```javascript
 breach.module('core').call('tabs_load_url', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
   if (err) console.log('error: %s', err);
@@ -71,6 +90,11 @@ breach.module('core').call('tabs_load_url', { id: '881d3dc8c12b8c8a08db935a292d4
 #### Tabs Back or Forward
 Go back for the specified tab.
 
+Name   | Description                 | Example
+------ | --------------------------- | -----------------------
+id     | The tab ID.                 | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
+offset | The number of tabs to skip. | true
+
 ```javascript
 breach.module('core').call('tabs_back_or_forward', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
   if (err) console.log('error: %s', err);
@@ -79,6 +103,10 @@ breach.module('core').call('tabs_back_or_forward', { id: '881d3dc8c12b8c8a08db93
 
 #### Tabs Reload
 Reload the specified tab.
+
+Name  | Description                      | Example
+----- | -------------------------------- | -----------------------
+id    | The tab ID.                      | 881d3dc8c12b8c8a08db935a292d448ceed6c3fc
 
 ```javascript
 breach.module('core').call('tabs_reload', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
@@ -108,6 +136,10 @@ breach.module('core').call('tabs_set_context_menu_builder', { id: '881d3dc8c12b8
 
 #### Tabs New Tab URL
 Sets the new tab URL as well (also used as default URL).
+
+Name  | Description      | Example
+----- | ---------------- | ----------------------------
+url   | The new tab URL. | http://127.0.0.1:8888/newtab
 
 ```javascript
 breach.module('core').call('tabs_new_tab_url', { id: '881d3dc8c12b8c8a08db935a292d448ceed6c3fc' }, function(err) {
@@ -139,9 +171,9 @@ breach.module('core').call('tabs_state', { id: '881d3dc8c12b8c8a08db935a292d448c
 #### Modules Add
 Add the specified module.
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_add', {
@@ -156,9 +188,9 @@ Install the specified module.
 
 *Note: Before installing you must [add the module](#modules-add).*
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_install', {
@@ -171,9 +203,9 @@ breach.module('core').call('modules_install', {
 #### Modules Remove
 Remove the specified module.
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_remove', {
@@ -186,9 +218,9 @@ breach.module('core').call('modules_remove', {
 #### Modules Update
 Update the specified module.
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_update', {
@@ -200,9 +232,9 @@ breach.module('core').call('modules_update', {
 #### Modules Run
 Runs the specified module by the path.
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_run', {
@@ -217,9 +249,9 @@ This method will kill a module process and then return the module details to you
 
 ##### Arguments
 
-| Name | Description              | Example                 |
-| ---- | ------------------------ | ----------------------- |
-| path | The git repository path. | github:breach/mod_strip |
+Name | Description              | Example
+---- | ------------------------ | -----------------------
+path | The git repository path. | github:breach/mod_strip
 
 ```javascript
 breach.module('core').call('modules_kill', {
