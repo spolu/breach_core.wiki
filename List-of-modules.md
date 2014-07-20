@@ -5,6 +5,7 @@ List your working modules here:
 * [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard) User customisable dashboard as new tab.
 * [mod_newtab_startpage](https://github.com/N00D13/newtab_startpage) A beautiful Startpage.
 * [mod_newtab_imageclock](https://github.com/thecopy/mod_newtab_imageclock) Another beautiful Startpage. With a clean clock and rotating nature images
+* [mod_newtab_momentum](https://github.com/johman10/new_tab_momentum) A momentum like new_tab module. It shows a clock with a greeting and a focus for every day.
 * [mod_feedread](https://github.com/N00D13/mod_newtab_feedread) A RSS Feed Reader Module. (Only works with Dropbox acc)
 * [mod_strip_improved](https://github.com/RobinMalfait/mod_strip_improved) An improved tab strip, with home and refresh button.
 
