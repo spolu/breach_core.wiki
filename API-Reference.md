@@ -23,6 +23,11 @@ Welcome to the Breach API reference wiki. This document details the different me
   - [#modules_run](#modules_run)
   - [#modules_kill](#modules_kill)
   - [#modules_list](#modules_list)
+- [Core Controls](#core-controls) ([source](https://github.com/breach/breach_core/blob/master/lib/core_controls.js))
+  - [#controls_set](#controls_set)
+  - [#controls_unset](#controls_unset)
+  - [#controls_dimension](#controls_dimension)
+  - [#controls_focus](#controls_focus)
 
 # Modules API Quick Start
 
@@ -423,6 +428,89 @@ Lists all the modules added to Breach.
 ```javascript
 breach.module('core').call('modules_list', {}, function(err, res) {
   if (err) return console.log('Unexpected Error: %s', err);
+  // ...
+});
+```
+
+# Core Controls
+The controls module is in charge of displaying and maintaining the state of browser controls. Controls are visual elements that persist across all parts of the browsing experience.
+
+## controls_set
+Sets a control for the specific control type.
+
+### Parameters
+* `String type` (**required**) - The control type reference.
+* `String url` (**required**) - The url where control template is located.
+* `Number dimension` - The size of the control.
+* `Boolean focus` - Whether to focus on the control.
+
+### Examples
+```javascript
+breach.module('core').call('controls_set', {
+  type: 'LEFT',
+  url: 'http://127.0.0.1:' + port + '/my_controls',
+  dimension: 250,
+  focus: false
+}, function(err) {
+  if (err) return console.log('Unexpected error: %s', err);
+  // ...
+});
+```
+
+---
+
+## controls_unset
+Unset the controls for a specific control type.
+
+### Parameters
+* `String type` (**required**) - The control type reference.
+
+### Examples
+```javascript
+breach.module('core').call('controls_unset', {
+  type: 'LEFT'
+}, function(err) {
+  if (err) return console.log('Unexpected error: %s', err);
+  // ...
+});
+```
+
+---
+
+## controls_dimension
+Set the dimensions for the specified control.
+
+### Parameters
+* `String type` (**required**) - The control type reference.
+* `Number dimension` - The size of the control.
+* `Boolean focus` - Whether to focus on the control.
+
+### Examples
+```javascript
+breach.module('core').call('controls_dimension', {
+  type: 'LEFT',
+  dimension: 250,
+  focus: false
+}, function(err) {
+  if (err) return console.log('Unexpected error: %s', err);
+  // ...
+});
+```
+
+---
+
+## controls_focus
+Focuses control for the specified control type.
+
+### Parameters
+* `String type` (**required**) - The control type reference.
+
+### Examples
+```javascript
+breach.module('core').call('controls_focus', {
+  type: 'LEFT'
+}, function(err) {
+  if (err) return console.log('Unexpected error: %s', err);
   // ...
 });
 ```
