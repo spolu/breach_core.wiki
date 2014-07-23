@@ -8,7 +8,7 @@ List your working modules here:
 * [mod_feedread](https://github.com/N00D13/mod_newtab_feedread) A RSS Feed Reader Module. (Only works with Dropbox acc)
 * [mod_strip_improved](https://github.com/RobinMalfait/mod_strip_improved) An improved tab strip, with home and refresh button.
 * [mod_duckduckgo](https://github.com/http-teapot/mod_duckduckgo) Search in toolbar and see results directly in Breach (uses DuckDuckGo API)
-* [mod_web_client](https://github.com/ngourley/mod_web_client) Web Client inspired similar to (and inspired by) POSTMAN.
+* [mod_web_client](https://github.com/ngourley/mod_web_client) Web Client similar to (and inspired by) POSTMAN.
 
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
