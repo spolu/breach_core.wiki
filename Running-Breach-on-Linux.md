@@ -9,12 +9,36 @@ Aborted (core dumped)
 
 To properly handle the access to the sandbox you have the following solutions:
 
-**Point Breach to an existing `chrome-sandbox** If you have chrome installed locally you can point Breach to the SUID sandbox locally installed. Depending on your install the path may change, but you should set the following environment variable:
+
+**1) Point Breach to an existing `chrome-sandbox`** 
+If you have chrome installed locally you can point Breach to the SUID sandbox locally installed. Depending on your install the path may change, but you should set the following environment variable:
 ```
 export CHROME_DEVEL_SANDBOX=/usr/local/sbin/chrome-devel-sandbox
 ```
+All available sandboxes can be found with this command:
+```
+sudo find / -name "*sandbox"
+```
+_Note that Ubuntu 14.04 has built-in sandbox so you don't need to install another._
 
-**Install the `chrome-devel-sandbox`** By following the instructions provided in the error: [LinuxSUIDSandboxDevelopment](https://code.google.com/p/chromium/wiki/LinuxSUIDSandboxDevelopment)
+
+**2) Install the `chrome-devel-sandbox`** 
+By following the instructions provided in the error: [LinuxSUIDSandboxDevelopment](https://code.google.com/p/chromium/wiki/LinuxSUIDSandboxDevelopment)
+
+**3) Disable chrome-sandbox (_always works for now_)**
+To do this you need to run this script in Breach directory :
+```
+sudo rm -rf $(dirname $0)/__AUTO_UPDATE_BUNDLE__/exo_browser/shell/*;
+sudo cp -a $(dirname $0)/__AUTO_UPDATE_BUNDLE__/breach_core/* $(dirname $0)/__AUTO_UPDATE_BUNDLE__/exo_browser/shell;
+sudo ln -s breach /usr/local/sbin/breach;
+```
+Then overwrite file 'breach' with this:
+```
+#!/usr/bin/env bash
+
+$(dirname $0)/__AUTO_UPDATE_BUNDLE__/exo_browser/exo_browser --disable-setuid-sandbox;
+```
+Now you can launch Breach by typing `breach` in terminal.
 
 
 ### `libudev.so.0` problem
