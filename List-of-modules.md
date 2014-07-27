@@ -23,3 +23,5 @@ List your module ideas here:
 * [mod_tor discussion](https://github.com/breach/breach_core/issues/86)
 * keepasshttp support, like in [passifox](https://github.com/pfn/passifox/)
 * status_bar
+* omnibox (like in google chrome): customizable list of results based on current input (search results preview, history lookup, time in location, weather in location, currency conversion, unit conversion, translation...)
+* touchpad gestures UI (previous/next, see all tabs...)
