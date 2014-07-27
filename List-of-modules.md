@@ -25,3 +25,4 @@ List your module ideas here:
 * status_bar
 * omnibox (like in google chrome): customizable list of results based on current input (search results preview, history lookup, time in location, weather in location, currency conversion, unit conversion, translation...)
 * touchpad gestures UI (previous/next, see all tabs...)
+* ad blocking
