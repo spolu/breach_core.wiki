@@ -7,6 +7,7 @@ You can find a list of working, in-progress, idea-stage modules here: [List of m
 #### API Reference
 
 If you wish to build a module, please refere to the API reference for `breach_core` here: [API Reference](https://github.com/breach/breach_core/wiki/API-Reference-v0.3)
+
 Make sure to visit [breach.cc/hack](http://breach.cc/hack) as well for tutorials.
 
 #### Public usage stats
