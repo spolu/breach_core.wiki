@@ -6,6 +6,7 @@ List your working modules here:
 * [mod_newtab_startpage](https://github.com/N00D13/newtab_startpage) A beautiful Startpage.
 * [mod_newtab_imageclock](https://github.com/thecopy/mod_newtab_imageclock) Another beautiful Startpage. With a clean clock and rotating nature images
 * [mod_newtab_momentum](https://github.com/johman10/new_tab_momentum) A momentum like new_tab module. It shows a clock with a greeting and a focus for every day.
+* [mod_newtab_hexclock](https://github.com/MrShemek/mod_newtab_hexclock) New tab page with hex clock.
 * [mod_feedread](https://github.com/N00D13/mod_newtab_feedread) A RSS Feed Reader Module. (Only works with Dropbox acc)
 * [mod_strip_improved](https://github.com/RobinMalfait/mod_strip_improved) An improved tab strip, with home and refresh button.
 * [mod_duckduckgo](https://github.com/http-teapot/mod_duckduckgo) Search in toolbar and see results directly in Breach (uses DuckDuckGo API)
