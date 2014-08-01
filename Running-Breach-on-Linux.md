@@ -11,7 +11,7 @@ To properly handle the access to the sandbox you have the following solutions:
 
 
 **1) Point Breach to an existing `chrome-sandbox`** 
-If you have chrome installed locally you can point Breach to the SUID sandbox locally installed. Depending on your install the path may change, but you should set the following environment variable:
+If you have Chrome or Chromium installed locally you can point Breach to the SUID sandbox locally installed. Depending on your install the path may change, but you should set the following environment variable:
 ```
 export CHROME_DEVEL_SANDBOX=/usr/local/sbin/chrome-devel-sandbox
 ```
