@@ -1,7 +1,7 @@
 Welcome to the Breach API reference wiki. This document details the different methods that are available while developing your own modules. We assume that you have read the wiki on [creating a new module](https://github.com/breach/breach_core/wiki/Creating-a-new-module) and understand how to [initialise your module](https://github.com/breach/breach_core/wiki/Creating-a-new-module#initialization-and-destruction).
 
 __This reference applies to versions `<= v0.3` of breach_core.__  
-_The next version `v0.4` will be based on exo_browser `v0.7` and will see it's API profoundly changed._
+_The next version `v0.4` will be based on exo_browser `v0.7` and will see it's API profoundly change over time._
 
 # Index
 - [Core Tabs](#core-tabs) ([source](https://github.com/breach/breach_core/blob/master/lib/core_tabs.js))
