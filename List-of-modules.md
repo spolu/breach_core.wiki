@@ -30,3 +30,4 @@ List your module ideas here:
 * loading progress: showing progress of the website, would be cool to have in the color bottom of the tab
 * tab manager: personally I want to get rid of the tag altogether and have a shortcut to show them (or small icon)
 * custom keystrokes: to open websites, dev tools, etc...
+* pin tabs
