@@ -30,3 +30,4 @@ List your module ideas here:
 * tab manager: personally I want to get rid of the tag altogether and have a shortcut to show them (or small icon)
 * custom keystrokes: to open websites, dev tools, etc...
 * pin tabs
+* Dock the Inspector to the right/left (important for responsive testing)
