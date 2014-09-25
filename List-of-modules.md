@@ -1,3 +1,6 @@
+[Discover mod_*](https://discovermod.meteor.com)  ([Github](https://github.com/zodern/module_discovery))
+Website to discover modules.
+
 List your working modules here:
 * [mod_strip](https://github.com/breach/mod_strip) Basic tabbing & url box system
 * [mod_stats](https://github.com/breach/mod_stats) Usage stats aggregation to GA
