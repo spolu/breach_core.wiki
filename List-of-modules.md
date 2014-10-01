@@ -14,6 +14,7 @@ List your working modules here:
 * [mod_strip_improved](https://github.com/RobinMalfait/mod_strip_improved) An improved tab strip, with home and refresh button.
 * [mod_duckduckgo](https://github.com/http-teapot/mod_duckduckgo) Search in toolbar and see results directly in Breach (uses DuckDuckGo API)
 * [mod_web_client](https://github.com/ngourley/mod_web_client) Web Client similar to (and inspired by) POSTMAN.
+* [mod_development](https://github.com/jonathan-reisdorf/mod_development) Development Module, currently contains the DevTools toolbar
 
 List your work-in-progress modules here:
 * [mod_bookmark](https://github.com/jonaldomo/mod_bookmark) and [discussion](https://github.com/breach/mod_strip/issues/15)
