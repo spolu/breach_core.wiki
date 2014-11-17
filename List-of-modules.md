@@ -5,7 +5,7 @@ List your working modules here:
 * [mod_strip](https://github.com/breach/mod_strip) Basic tabbing & url box system
 * [mod_stats](https://github.com/breach/mod_stats) Usage stats aggregation to GA
 * [mod_newtab_clock](https://github.com/RobinMalfait/mod_newtab_clock) A beautiful new tab page.
-* [mod_newtab](https://github.com/mblode/mod_newtab) A simple new tab page with clock and weather.
+* [mod_newtab](https://github.com/mblode/mod_newtab) A simple new tab page with the weather and a clock.
 * [mod_newtab_dashboard](https://github.com/shrikantpatnaik/mod_newtab_dashboard) User customisable dashboard as new tab.
 * [mod_newtab_startpage](https://github.com/N00D13/newtab_startpage) A beautiful Startpage.
 * [mod_newtab_imageclock](https://github.com/thecopy/mod_newtab_imageclock) Another beautiful Startpage. With a clean clock and rotating nature images
