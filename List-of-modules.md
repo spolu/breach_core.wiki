@@ -36,3 +36,6 @@ List your module ideas here:
 * custom keystrokes: to open websites, dev tools, etc...
 * pin tabs
 * Dock the Inspector to the right/left (important for responsive testing)
+* Pane Splitting (like in a terminal - so you could have a mobile view of facebook, a google searchbar and a view of another module on the same tab)
+* [tty.js](https://github.com/chjj/tty.js/) module
+* vim interface similar to [vimperator](http://www.vimperator.org/vimperator)
